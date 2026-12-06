@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f8; color: #1b2733; }
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; padding: 12px 20px; background: #0b3d5c; }
+header a, header button { color: #fff; text-decoration: none; margin-left: 14px; background: none; border: 0; cursor: pointer; font-size: 1rem; }
+.brand { font-weight: 700; font-size: 1.3rem; margin-left: 0; }
+main { max-width: 760px; margin: 24px auto; padding: 0 16px; }
+footer { text-align: center; color: #667; padding: 24px; font-size: .9rem; }
+.card { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 1px 4px #0002; }
+label { display: block; margin: 12px 0; font-weight: 600; }
+input, textarea, select { width: 100%; padding: 9px; margin-top: 4px; border: 1px solid #b7c0c9; border-radius: 6px; font: inherit; }
+input[type=checkbox] { width: auto; margin-right: 8px; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.row input { flex: 1; margin: 0; min-width: 140px; }
+button { background: #0b7285; color: #fff; border: 0; padding: 9px 16px; border-radius: 6px; cursor: pointer; font: inherit; }
+button.link { background: none; color: #0b7285; text-decoration: underline; }
+.error { color: #c92a2a; } .muted { color: #667; }
+.code { font-size: 1.6rem; font-weight: 700; letter-spacing: 2px; font-family: monospace; }
+.badge { font-size: .75rem; padding: 2px 8px; border-radius: 10px; background: #dee2e6; }
+.badge.RESOLVED { background: #b2f2bb; } .badge.DISMISSED { background: #ced4da; }
+.badge.INVESTIGATING { background: #ffe066; } .badge.UNDER_REVIEW { background: #a5d8ff; }
+.item { border-top: 1px solid #e3e8ee; padding: 12px 0; }
+.kpis { display: flex; gap: 12px; } .kpis div { flex: 1; text-align: center; background: #eef3f7; padding: 12px; border-radius: 8px; }
+.kpis b { display: block; font-size: 1.6rem; }
+.bar { display: flex; align-items: center; gap: 8px; margin: 6px 0; } .bar span { width: 130px; font-size: .85rem; }
+.bar .track { flex: 1; background: #e9ecef; height: 14px; border-radius: 7px; } .bar .fill { background: #0b7285; height: 100%; border-radius: 7px; }
