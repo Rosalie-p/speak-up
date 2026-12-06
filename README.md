@@ -69,7 +69,9 @@ the report lifecycle, anonymity of the public tracking view, and the average res
 | GET | /stats | public |
 
 ## Screenshots
-Add screenshots of: submit page, tracking page, dashboard, officer queue, /docs page, and a passing `pytest` run.
-
-## Contributions
-Add a table of who did what (name, tasks, commits).
+![Submit a report](docs/screenshots/submit.png)
+![Tracking code issued](docs/screenshots/report-received.png)
+![Track a report](docs/screenshots/track.png)
+![Public dashboard](docs/screenshots/dashboard.png)
+![Officer queue](docs/screenshots/officer.png)
+![API docs](docs/screenshots/swagger.png)
